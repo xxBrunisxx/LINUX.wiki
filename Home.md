@@ -31,7 +31,7 @@ O comando usado para deletar diretórios vazios no Linux é rmdir. Se nenhuma op
 
 O comando cp seguido do nome do artefato de origem e posteriormente informe o caminho de destino para ele. 
 
-** Mover arquivos **
+**Mover arquivos**
 
 MV- Comando usado para poder mover os arquivos Exemplo: mv nomedoarquivo.txt /home/username/Documents.
 
