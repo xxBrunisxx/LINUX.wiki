@@ -12,9 +12,9 @@ Exemplo: cd /home/baixaki/Desktop – Acessa a pasta correspondente à área de 
 
 mkdir, com ele noa conseguimos criar um diretório. Para criar uma pasta é somente digitar o comando mkdir seguido do nome da pasta que você deseja criar.
 
-* Deletar pastas
-* Exibir arquivos 
-* Copiar arquivos
-* Mover arquivos 
+**Deletar pastas**
+** Exibir arquivos **
+** Copiar arquivos**
+** Mover arquivos **
 
 
