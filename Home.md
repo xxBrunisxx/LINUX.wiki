@@ -35,4 +35,8 @@ O comando cp seguido do nome do artefato de origem e posteriormente informe o ca
 
 MV- Comando usado para poder mover os arquivos Exemplo: mv nomedoarquivo.txt /home/username/Documents.
 
+Criar arquivo Cat > nome do arquivo.txt- Comando usado para criar um novo arquivo dentro de uma pasta. Exemplo: cat > arquivotext.txt
+
+Exibir conteudo do arquivo: cat - comando usado para exibir o conteudo que esta dentro do arquivo dentro da pasta Exemplo: cat arquivotext.txt
+
 
